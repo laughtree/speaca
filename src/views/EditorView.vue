@@ -145,22 +145,6 @@ watch(
   </n-flex>
 </template>
 <style scoped>
-#editorview-outer {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  height: 100vh;
-  width: 100vw;
-  gap: 0;
-}
-
-#sider-left {
-  background-color: transparent;
-}
-
-#sider-right {
-  background-color: transparent;
-}
-
 #editor-area {
   display: grid;
   grid-template-rows: auto 1fr auto;
